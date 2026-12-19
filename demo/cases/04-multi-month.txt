@@ -1,0 +1,1805 @@
+----------------------------------------
+Time: 2026-03-05T20:03:04+00:00 host
+IP: 203.0.113.208
+Attempted user: root
+Full log: 2026-03-05T20:03:04+00:00 host sshd-session[40001]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.208  user=root
+----------------------------------------
+Time: 2026-03-05T20:03:04+00:00 host
+IP: 203.0.113.208
+Attempted user: root
+Full log: 2026-03-05T20:03:04+00:00 host sshd-session[40001]: Failed password for invalid user root from 203.0.113.208 port 54847 ssh2
+----------------------------------------
+Time: 2026-03-05T06:02:05+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-03-05T06:02:05+00:00 host sshd-session[40002]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-03-05T06:02:05+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-03-05T06:02:05+00:00 host sshd-session[40002]: Failed password for invalid user ubuntu from 192.0.2.103 port 29443 ssh2
+----------------------------------------
+Time: 2026-03-05T18:07:14+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-03-05T18:07:14+00:00 host sshd-session[40003]: Failed password for invalid user root from 198.51.100.26 port 42352 ssh2
+----------------------------------------
+Time: 2026-03-06T01:35:54+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-06T01:35:54+00:00 host sshd-session[40004]: Invalid user root from 192.0.2.103 port 9751
+----------------------------------------
+Time: 2026-03-06T01:35:54+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-06T01:35:54+00:00 host sshd-session[40004]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=root
+----------------------------------------
+Time: 2026-03-06T01:35:54+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-06T01:35:54+00:00 host sshd-session[40004]: Failed password for invalid user root from 192.0.2.103 port 9751 ssh2
+----------------------------------------
+Time: 2026-03-06T17:52:43+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-03-06T17:52:43+00:00 host sshd-session[40005]: Invalid user admin from 192.0.2.103 port 12868
+----------------------------------------
+Time: 2026-03-06T17:52:43+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-03-06T17:52:43+00:00 host sshd-session[40005]: Failed password for invalid user admin from 192.0.2.103 port 12868 ssh2
+----------------------------------------
+Time: 2026-03-06T17:45:04+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-06T17:45:04+00:00 host sshd-session[40006]: Invalid user root from 192.0.2.103 port 38010
+----------------------------------------
+Time: 2026-03-06T17:45:04+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-06T17:45:04+00:00 host sshd-session[40006]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=root
+----------------------------------------
+Time: 2026-03-06T17:45:04+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-06T17:45:04+00:00 host sshd-session[40006]: Failed password for invalid user root from 192.0.2.103 port 38010 ssh2
+----------------------------------------
+Time: 2026-03-06T10:29:37+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-03-06T10:29:37+00:00 host sshd-session[40007]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=admin
+----------------------------------------
+Time: 2026-03-06T10:29:37+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-03-06T10:29:37+00:00 host sshd-session[40007]: Failed password for invalid user admin from 203.0.113.84 port 61542 ssh2
+----------------------------------------
+Time: 2026-03-07T02:36:19+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-03-07T02:36:19+00:00 host sshd-session[40008]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=root
+----------------------------------------
+Time: 2026-03-07T02:36:19+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-03-07T02:36:19+00:00 host sshd-session[40008]: Failed password for invalid user root from 203.0.113.84 port 35443 ssh2
+----------------------------------------
+Time: 2026-03-07T03:32:26+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-03-07T03:32:26+00:00 host sshd-session[40009]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=root
+----------------------------------------
+Time: 2026-03-07T03:32:26+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-03-07T03:32:26+00:00 host sshd-session[40009]: Failed password for invalid user root from 198.51.100.26 port 11834 ssh2
+----------------------------------------
+Time: 2026-03-09T17:36:50+00:00 host
+IP: 203.0.113.208
+Attempted user: root
+Full log: 2026-03-09T17:36:50+00:00 host sshd-session[40010]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.208  user=root
+----------------------------------------
+Time: 2026-03-09T17:36:50+00:00 host
+IP: 203.0.113.208
+Attempted user: root
+Full log: 2026-03-09T17:36:50+00:00 host sshd-session[40010]: Failed password for invalid user root from 203.0.113.208 port 58399 ssh2
+----------------------------------------
+Time: 2026-03-10T02:53:05+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-03-10T02:53:05+00:00 host sshd-session[40011]: Invalid user oracle from 198.51.100.26 port 62934
+----------------------------------------
+Time: 2026-03-10T02:53:05+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-03-10T02:53:05+00:00 host sshd-session[40011]: Failed password for invalid user oracle from 198.51.100.26 port 62934 ssh2
+----------------------------------------
+Time: 2026-03-10T22:19:41+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-03-10T22:19:41+00:00 host sshd-session[40012]: Failed password for invalid user ubuntu from 192.0.2.103 port 38900 ssh2
+----------------------------------------
+Time: 2026-03-10T21:22:01+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-03-10T21:22:01+00:00 host sshd-session[40013]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=admin
+----------------------------------------
+Time: 2026-03-10T21:22:01+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-03-10T21:22:01+00:00 host sshd-session[40013]: Failed password for invalid user admin from 192.0.2.103 port 62670 ssh2
+----------------------------------------
+Time: 2026-03-11T09:08:47+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-03-11T09:08:47+00:00 host sshd-session[40014]: Invalid user root from 198.51.100.26 port 17251
+----------------------------------------
+Time: 2026-03-11T09:08:47+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-03-11T09:08:47+00:00 host sshd-session[40014]: Failed password for invalid user root from 198.51.100.26 port 17251 ssh2
+----------------------------------------
+Time: 2026-03-12T12:35:17+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-03-12T12:35:17+00:00 host sshd-session[40015]: Invalid user admin from 192.0.2.103 port 58917
+----------------------------------------
+Time: 2026-03-12T12:35:17+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-03-12T12:35:17+00:00 host sshd-session[40015]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=admin
+----------------------------------------
+Time: 2026-03-12T12:35:17+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-03-12T12:35:17+00:00 host sshd-session[40015]: Failed password for invalid user admin from 192.0.2.103 port 58917 ssh2
+----------------------------------------
+Time: 2026-03-12T11:43:56+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-03-12T11:43:56+00:00 host sshd-session[40016]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=oracle
+----------------------------------------
+Time: 2026-03-12T11:43:56+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-03-12T11:43:56+00:00 host sshd-session[40016]: Failed password for invalid user oracle from 198.51.100.26 port 25956 ssh2
+----------------------------------------
+Time: 2026-03-12T21:14:00+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-12T21:14:00+00:00 host sshd-session[40017]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=root
+----------------------------------------
+Time: 2026-03-12T21:14:00+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-12T21:14:00+00:00 host sshd-session[40017]: Failed password for invalid user root from 192.0.2.103 port 32806 ssh2
+----------------------------------------
+Time: 2026-03-12T13:34:23+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-12T13:34:23+00:00 host sshd-session[40018]: Failed password for invalid user root from 192.0.2.103 port 40988 ssh2
+----------------------------------------
+Time: 2026-03-13T12:25:25+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-03-13T12:25:25+00:00 host sshd-session[40019]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=oracle
+----------------------------------------
+Time: 2026-03-13T12:25:25+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-03-13T12:25:25+00:00 host sshd-session[40019]: Failed password for invalid user oracle from 198.51.100.26 port 7809 ssh2
+----------------------------------------
+Time: 2026-03-14T14:10:07+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-14T14:10:07+00:00 host sshd-session[40020]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=root
+----------------------------------------
+Time: 2026-03-14T14:10:07+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-14T14:10:07+00:00 host sshd-session[40020]: Failed password for invalid user root from 192.0.2.103 port 23309 ssh2
+----------------------------------------
+Time: 2026-03-14T11:39:01+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-03-14T11:39:01+00:00 host sshd-session[40021]: Failed password for invalid user root from 198.51.100.26 port 5632 ssh2
+----------------------------------------
+Time: 2026-03-16T15:07:07+00:00 host
+IP: 203.0.113.208
+Attempted user: root
+Full log: 2026-03-16T15:07:07+00:00 host sshd-session[40022]: Failed password for invalid user root from 203.0.113.208 port 56659 ssh2
+----------------------------------------
+Time: 2026-03-16T02:09:06+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-03-16T02:09:06+00:00 host sshd-session[40023]: Invalid user oracle from 198.51.100.26 port 50154
+----------------------------------------
+Time: 2026-03-16T02:09:06+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-03-16T02:09:06+00:00 host sshd-session[40023]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=oracle
+----------------------------------------
+Time: 2026-03-16T02:09:06+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-03-16T02:09:06+00:00 host sshd-session[40023]: Failed password for invalid user oracle from 198.51.100.26 port 50154 ssh2
+----------------------------------------
+Time: 2026-03-16T16:01:13+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-03-16T16:01:13+00:00 host sshd-session[40024]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.197  user=root
+----------------------------------------
+Time: 2026-03-16T16:01:13+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-03-16T16:01:13+00:00 host sshd-session[40024]: Failed password for invalid user root from 192.0.2.197 port 63347 ssh2
+----------------------------------------
+Time: 2026-03-17T20:55:05+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-03-17T20:55:05+00:00 host sshd-session[40025]: Failed password for invalid user admin from 203.0.113.84 port 46649 ssh2
+----------------------------------------
+Time: 2026-03-18T17:34:49+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-18T17:34:49+00:00 host sshd-session[40026]: Invalid user root from 192.0.2.103 port 33968
+----------------------------------------
+Time: 2026-03-18T17:34:49+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-18T17:34:49+00:00 host sshd-session[40026]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=root
+----------------------------------------
+Time: 2026-03-18T17:34:49+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-18T17:34:49+00:00 host sshd-session[40026]: Failed password for invalid user root from 192.0.2.103 port 33968 ssh2
+----------------------------------------
+Time: 2026-03-18T07:52:25+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-03-18T07:52:25+00:00 host sshd-session[40027]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.197  user=root
+----------------------------------------
+Time: 2026-03-18T07:52:25+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-03-18T07:52:25+00:00 host sshd-session[40027]: Failed password for invalid user root from 192.0.2.197 port 49512 ssh2
+----------------------------------------
+Time: 2026-03-19T00:50:17+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-19T00:50:17+00:00 host sshd-session[40028]: Invalid user root from 192.0.2.103 port 31972
+----------------------------------------
+Time: 2026-03-19T00:50:17+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-19T00:50:17+00:00 host sshd-session[40028]: Failed password for invalid user root from 192.0.2.103 port 31972 ssh2
+----------------------------------------
+Time: 2026-03-19T23:22:23+00:00 host
+IP: 203.0.113.208
+Attempted user: root
+Full log: 2026-03-19T23:22:23+00:00 host sshd-session[40029]: Invalid user root from 203.0.113.208 port 6302
+----------------------------------------
+Time: 2026-03-19T23:22:23+00:00 host
+IP: 203.0.113.208
+Attempted user: root
+Full log: 2026-03-19T23:22:23+00:00 host sshd-session[40029]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.208  user=root
+----------------------------------------
+Time: 2026-03-19T23:22:23+00:00 host
+IP: 203.0.113.208
+Attempted user: root
+Full log: 2026-03-19T23:22:23+00:00 host sshd-session[40029]: Failed password for invalid user root from 203.0.113.208 port 6302 ssh2
+----------------------------------------
+Time: 2026-03-19T15:39:57+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-19T15:39:57+00:00 host sshd-session[40030]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=root
+----------------------------------------
+Time: 2026-03-19T15:39:57+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-19T15:39:57+00:00 host sshd-session[40030]: Failed password for invalid user root from 192.0.2.103 port 41018 ssh2
+----------------------------------------
+Time: 2026-03-19T21:07:58+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-03-19T21:07:58+00:00 host sshd-session[40031]: Failed password for invalid user root from 203.0.113.84 port 26487 ssh2
+----------------------------------------
+Time: 2026-03-20T20:21:05+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-03-20T20:21:05+00:00 host sshd-session[40032]: Failed password for invalid user test from 192.0.2.197 port 53506 ssh2
+----------------------------------------
+Time: 2026-03-20T23:10:10+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-03-20T23:10:10+00:00 host sshd-session[40033]: Invalid user root from 198.51.100.26 port 9349
+----------------------------------------
+Time: 2026-03-20T23:10:10+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-03-20T23:10:10+00:00 host sshd-session[40033]: Failed password for invalid user root from 198.51.100.26 port 9349 ssh2
+----------------------------------------
+Time: 2026-03-20T19:52:38+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-03-20T19:52:38+00:00 host sshd-session[40034]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=root
+----------------------------------------
+Time: 2026-03-20T19:52:38+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-03-20T19:52:38+00:00 host sshd-session[40034]: Failed password for invalid user root from 198.51.100.26 port 32111 ssh2
+----------------------------------------
+Time: 2026-03-20T00:00:51+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-03-20T00:00:51+00:00 host sshd-session[40035]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=root
+----------------------------------------
+Time: 2026-03-20T00:00:51+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-03-20T00:00:51+00:00 host sshd-session[40035]: Failed password for invalid user root from 198.51.100.26 port 64652 ssh2
+----------------------------------------
+Time: 2026-03-21T06:01:16+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-03-21T06:01:16+00:00 host sshd-session[40036]: Invalid user root from 198.51.100.26 port 14968
+----------------------------------------
+Time: 2026-03-21T06:01:16+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-03-21T06:01:16+00:00 host sshd-session[40036]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=root
+----------------------------------------
+Time: 2026-03-21T06:01:16+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-03-21T06:01:16+00:00 host sshd-session[40036]: Failed password for invalid user root from 198.51.100.26 port 14968 ssh2
+----------------------------------------
+Time: 2026-03-21T17:26:53+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-03-21T17:26:53+00:00 host sshd-session[40037]: Invalid user oracle from 198.51.100.26 port 9614
+----------------------------------------
+Time: 2026-03-21T17:26:53+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-03-21T17:26:53+00:00 host sshd-session[40037]: Failed password for invalid user oracle from 198.51.100.26 port 9614 ssh2
+----------------------------------------
+Time: 2026-03-22T04:34:09+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-03-22T04:34:09+00:00 host sshd-session[40038]: Failed password for invalid user ubuntu from 192.0.2.197 port 35332 ssh2
+----------------------------------------
+Time: 2026-03-22T00:49:51+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-03-22T00:49:51+00:00 host sshd-session[40039]: Invalid user ubuntu from 192.0.2.197 port 10841
+----------------------------------------
+Time: 2026-03-22T00:49:51+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-03-22T00:49:51+00:00 host sshd-session[40039]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.197  user=ubuntu
+----------------------------------------
+Time: 2026-03-22T00:49:51+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-03-22T00:49:51+00:00 host sshd-session[40039]: Failed password for invalid user ubuntu from 192.0.2.197 port 10841 ssh2
+----------------------------------------
+Time: 2026-03-22T10:43:33+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-03-22T10:43:33+00:00 host sshd-session[40040]: Failed password for invalid user root from 203.0.113.84 port 35805 ssh2
+----------------------------------------
+Time: 2026-03-22T01:15:12+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-03-22T01:15:12+00:00 host sshd-session[40041]: Invalid user ubuntu from 192.0.2.103 port 19172
+----------------------------------------
+Time: 2026-03-22T01:15:12+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-03-22T01:15:12+00:00 host sshd-session[40041]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-03-22T01:15:12+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-03-22T01:15:12+00:00 host sshd-session[40041]: Failed password for invalid user ubuntu from 192.0.2.103 port 19172 ssh2
+----------------------------------------
+Time: 2026-03-23T14:20:39+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-03-23T14:20:39+00:00 host sshd-session[40042]: Failed password for invalid user root from 198.51.100.26 port 64814 ssh2
+----------------------------------------
+Time: 2026-03-23T16:34:51+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-03-23T16:34:51+00:00 host sshd-session[40043]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=admin
+----------------------------------------
+Time: 2026-03-23T16:34:51+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-03-23T16:34:51+00:00 host sshd-session[40043]: Failed password for invalid user admin from 203.0.113.84 port 32352 ssh2
+----------------------------------------
+Time: 2026-03-23T17:57:12+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-03-23T17:57:12+00:00 host sshd-session[40044]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=oracle
+----------------------------------------
+Time: 2026-03-23T17:57:12+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-03-23T17:57:12+00:00 host sshd-session[40044]: Failed password for invalid user oracle from 198.51.100.26 port 56074 ssh2
+----------------------------------------
+Time: 2026-03-23T02:42:15+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-03-23T02:42:15+00:00 host sshd-session[40045]: Invalid user oracle from 198.51.100.26 port 29095
+----------------------------------------
+Time: 2026-03-23T02:42:15+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-03-23T02:42:15+00:00 host sshd-session[40045]: Failed password for invalid user oracle from 198.51.100.26 port 29095 ssh2
+----------------------------------------
+Time: 2026-03-24T22:41:42+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-03-24T22:41:42+00:00 host sshd-session[40046]: Invalid user root from 192.0.2.197 port 25022
+----------------------------------------
+Time: 2026-03-24T22:41:42+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-03-24T22:41:42+00:00 host sshd-session[40046]: Failed password for invalid user root from 192.0.2.197 port 25022 ssh2
+----------------------------------------
+Time: 2026-03-25T12:56:31+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-25T12:56:31+00:00 host sshd-session[40047]: Failed password for invalid user root from 192.0.2.103 port 11692 ssh2
+----------------------------------------
+Time: 2026-03-25T16:25:21+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-03-25T16:25:21+00:00 host sshd-session[40048]: Invalid user admin from 192.0.2.103 port 28632
+----------------------------------------
+Time: 2026-03-25T16:25:21+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-03-25T16:25:21+00:00 host sshd-session[40048]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=admin
+----------------------------------------
+Time: 2026-03-25T16:25:21+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-03-25T16:25:21+00:00 host sshd-session[40048]: Failed password for invalid user admin from 192.0.2.103 port 28632 ssh2
+----------------------------------------
+Time: 2026-03-25T10:35:29+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-03-25T10:35:29+00:00 host sshd-session[40049]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=root
+----------------------------------------
+Time: 2026-03-25T10:35:29+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-03-25T10:35:29+00:00 host sshd-session[40049]: Failed password for invalid user root from 203.0.113.84 port 29889 ssh2
+----------------------------------------
+Time: 2026-03-25T16:04:07+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-03-25T16:04:07+00:00 host sshd-session[40050]: Failed password for invalid user oracle from 198.51.100.26 port 61221 ssh2
+----------------------------------------
+Time: 2026-03-26T01:57:49+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-03-26T01:57:49+00:00 host sshd-session[40051]: Invalid user admin from 192.0.2.103 port 12922
+----------------------------------------
+Time: 2026-03-26T01:57:49+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-03-26T01:57:49+00:00 host sshd-session[40051]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=admin
+----------------------------------------
+Time: 2026-03-26T01:57:49+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-03-26T01:57:49+00:00 host sshd-session[40051]: Failed password for invalid user admin from 192.0.2.103 port 12922 ssh2
+----------------------------------------
+Time: 2026-03-27T08:25:09+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-03-27T08:25:09+00:00 host sshd-session[40052]: Failed password for invalid user ubuntu from 192.0.2.197 port 36190 ssh2
+----------------------------------------
+Time: 2026-03-27T08:03:51+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-03-27T08:03:51+00:00 host sshd-session[40053]: Invalid user root from 203.0.113.84 port 46126
+----------------------------------------
+Time: 2026-03-27T08:03:51+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-03-27T08:03:51+00:00 host sshd-session[40053]: Failed password for invalid user root from 203.0.113.84 port 46126 ssh2
+----------------------------------------
+Time: 2026-03-27T20:05:51+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-27T20:05:51+00:00 host sshd-session[40054]: Invalid user root from 192.0.2.103 port 18099
+----------------------------------------
+Time: 2026-03-27T20:05:51+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-27T20:05:51+00:00 host sshd-session[40054]: Failed password for invalid user root from 192.0.2.103 port 18099 ssh2
+----------------------------------------
+Time: 2026-03-27T14:00:21+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-03-27T14:00:21+00:00 host sshd-session[40055]: Failed password for invalid user root from 192.0.2.103 port 37269 ssh2
+----------------------------------------
+Time: 2026-03-28T07:07:10+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-03-28T07:07:10+00:00 host sshd-session[40056]: Invalid user ubuntu from 192.0.2.103 port 18187
+----------------------------------------
+Time: 2026-03-28T07:07:10+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-03-28T07:07:10+00:00 host sshd-session[40056]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-03-28T07:07:10+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-03-28T07:07:10+00:00 host sshd-session[40056]: Failed password for invalid user ubuntu from 192.0.2.103 port 18187 ssh2
+----------------------------------------
+Time: 2026-03-28T16:48:13+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-03-28T16:48:13+00:00 host sshd-session[40057]: Failed password for invalid user admin from 192.0.2.103 port 20026 ssh2
+----------------------------------------
+Time: 2026-03-30T00:01:46+00:00 host
+IP: 203.0.113.208
+Attempted user: root
+Full log: 2026-03-30T00:01:46+00:00 host sshd-session[40058]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.208  user=root
+----------------------------------------
+Time: 2026-03-30T00:01:46+00:00 host
+IP: 203.0.113.208
+Attempted user: root
+Full log: 2026-03-30T00:01:46+00:00 host sshd-session[40058]: Failed password for invalid user root from 203.0.113.208 port 34162 ssh2
+----------------------------------------
+Time: 2026-03-31T03:42:52+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-03-31T03:42:52+00:00 host sshd-session[40059]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=admin
+----------------------------------------
+Time: 2026-03-31T03:42:52+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-03-31T03:42:52+00:00 host sshd-session[40059]: Failed password for invalid user admin from 192.0.2.103 port 43629 ssh2
+----------------------------------------
+Time: 2026-03-31T16:19:44+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-03-31T16:19:44+00:00 host sshd-session[40060]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.197  user=test
+----------------------------------------
+Time: 2026-03-31T16:19:44+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-03-31T16:19:44+00:00 host sshd-session[40060]: Failed password for invalid user test from 192.0.2.197 port 15126 ssh2
+----------------------------------------
+Time: 2026-03-31T23:40:08+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-03-31T23:40:08+00:00 host sshd-session[40061]: Failed password for invalid user ubuntu from 192.0.2.197 port 27546 ssh2
+----------------------------------------
+Time: 2026-03-31T02:40:47+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-03-31T02:40:47+00:00 host sshd-session[40062]: Invalid user root from 192.0.2.197 port 58686
+----------------------------------------
+Time: 2026-03-31T02:40:47+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-03-31T02:40:47+00:00 host sshd-session[40062]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.197  user=root
+----------------------------------------
+Time: 2026-03-31T02:40:47+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-03-31T02:40:47+00:00 host sshd-session[40062]: Failed password for invalid user root from 192.0.2.197 port 58686 ssh2
+----------------------------------------
+Time: 2026-04-01T16:42:18+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-01T16:42:18+00:00 host sshd-session[40063]: Invalid user admin from 203.0.113.84 port 40265
+----------------------------------------
+Time: 2026-04-01T16:42:18+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-01T16:42:18+00:00 host sshd-session[40063]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=admin
+----------------------------------------
+Time: 2026-04-01T16:42:18+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-01T16:42:18+00:00 host sshd-session[40063]: Failed password for invalid user admin from 203.0.113.84 port 40265 ssh2
+----------------------------------------
+Time: 2026-04-02T14:00:16+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-04-02T14:00:16+00:00 host sshd-session[40064]: Failed password for invalid user admin from 192.0.2.103 port 24888 ssh2
+----------------------------------------
+Time: 2026-04-02T01:56:19+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-04-02T01:56:19+00:00 host sshd-session[40065]: Invalid user root from 198.51.100.26 port 15302
+----------------------------------------
+Time: 2026-04-02T01:56:19+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-04-02T01:56:19+00:00 host sshd-session[40065]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=root
+----------------------------------------
+Time: 2026-04-02T01:56:19+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-04-02T01:56:19+00:00 host sshd-session[40065]: Failed password for invalid user root from 198.51.100.26 port 15302 ssh2
+----------------------------------------
+Time: 2026-04-02T08:32:41+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-04-02T08:32:41+00:00 host sshd-session[40066]: Invalid user admin from 192.0.2.103 port 14195
+----------------------------------------
+Time: 2026-04-02T08:32:41+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-04-02T08:32:41+00:00 host sshd-session[40066]: Failed password for invalid user admin from 192.0.2.103 port 14195 ssh2
+----------------------------------------
+Time: 2026-04-02T04:25:37+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-04-02T04:25:37+00:00 host sshd-session[40067]: Invalid user root from 192.0.2.103 port 3754
+----------------------------------------
+Time: 2026-04-02T04:25:37+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-04-02T04:25:37+00:00 host sshd-session[40067]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=root
+----------------------------------------
+Time: 2026-04-02T04:25:37+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-04-02T04:25:37+00:00 host sshd-session[40067]: Failed password for invalid user root from 192.0.2.103 port 3754 ssh2
+----------------------------------------
+Time: 2026-04-03T04:42:57+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-03T04:42:57+00:00 host sshd-session[40068]: Failed password for invalid user ubuntu from 192.0.2.103 port 47947 ssh2
+----------------------------------------
+Time: 2026-04-03T04:18:46+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-03T04:18:46+00:00 host sshd-session[40069]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=admin
+----------------------------------------
+Time: 2026-04-03T04:18:46+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-03T04:18:46+00:00 host sshd-session[40069]: Failed password for invalid user admin from 203.0.113.84 port 41571 ssh2
+----------------------------------------
+Time: 2026-04-04T16:48:32+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-04-04T16:48:32+00:00 host sshd-session[40070]: Failed password for invalid user root from 203.0.113.84 port 38279 ssh2
+----------------------------------------
+Time: 2026-04-04T22:43:44+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-04-04T22:43:44+00:00 host sshd-session[40071]: Invalid user ubuntu from 192.0.2.197 port 43156
+----------------------------------------
+Time: 2026-04-04T22:43:44+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-04-04T22:43:44+00:00 host sshd-session[40071]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.197  user=ubuntu
+----------------------------------------
+Time: 2026-04-04T22:43:44+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-04-04T22:43:44+00:00 host sshd-session[40071]: Failed password for invalid user ubuntu from 192.0.2.197 port 43156 ssh2
+----------------------------------------
+Time: 2026-04-04T03:24:53+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-04-04T03:24:53+00:00 host sshd-session[40072]: Failed password for invalid user admin from 192.0.2.103 port 30606 ssh2
+----------------------------------------
+Time: 2026-04-04T15:16:00+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-04-04T15:16:00+00:00 host sshd-session[40073]: Failed password for invalid user root from 203.0.113.84 port 30970 ssh2
+----------------------------------------
+Time: 2026-04-06T23:47:30+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-04-06T23:47:30+00:00 host sshd-session[40074]: Failed password for invalid user root from 203.0.113.84 port 17551 ssh2
+----------------------------------------
+Time: 2026-04-07T07:47:41+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-04-07T07:47:41+00:00 host sshd-session[40075]: Failed password for invalid user root from 203.0.113.84 port 64969 ssh2
+----------------------------------------
+Time: 2026-04-07T09:49:02+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-07T09:49:02+00:00 host sshd-session[40076]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-04-07T09:49:02+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-07T09:49:02+00:00 host sshd-session[40076]: Failed password for invalid user ubuntu from 192.0.2.103 port 41458 ssh2
+----------------------------------------
+Time: 2026-04-08T23:44:19+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-08T23:44:19+00:00 host sshd-session[40077]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-04-08T23:44:19+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-08T23:44:19+00:00 host sshd-session[40077]: Failed password for invalid user ubuntu from 192.0.2.103 port 41731 ssh2
+----------------------------------------
+Time: 2026-04-08T21:06:44+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-04-08T21:06:44+00:00 host sshd-session[40078]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=admin
+----------------------------------------
+Time: 2026-04-08T21:06:44+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-04-08T21:06:44+00:00 host sshd-session[40078]: Failed password for invalid user admin from 192.0.2.103 port 15290 ssh2
+----------------------------------------
+Time: 2026-04-09T03:57:35+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-04-09T03:57:35+00:00 host sshd-session[40079]: Invalid user oracle from 198.51.100.26 port 14082
+----------------------------------------
+Time: 2026-04-09T03:57:35+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-04-09T03:57:35+00:00 host sshd-session[40079]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=oracle
+----------------------------------------
+Time: 2026-04-09T03:57:35+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-04-09T03:57:35+00:00 host sshd-session[40079]: Failed password for invalid user oracle from 198.51.100.26 port 14082 ssh2
+----------------------------------------
+Time: 2026-04-09T14:04:52+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-04-09T14:04:52+00:00 host sshd-session[40080]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=oracle
+----------------------------------------
+Time: 2026-04-09T14:04:52+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-04-09T14:04:52+00:00 host sshd-session[40080]: Failed password for invalid user oracle from 198.51.100.26 port 34225 ssh2
+----------------------------------------
+Time: 2026-04-09T06:04:37+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-04-09T06:04:37+00:00 host sshd-session[40081]: Invalid user root from 192.0.2.103 port 6942
+----------------------------------------
+Time: 2026-04-09T06:04:37+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-04-09T06:04:37+00:00 host sshd-session[40081]: Failed password for invalid user root from 192.0.2.103 port 6942 ssh2
+----------------------------------------
+Time: 2026-04-10T16:17:56+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-10T16:17:56+00:00 host sshd-session[40082]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-04-10T16:17:56+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-10T16:17:56+00:00 host sshd-session[40082]: Failed password for invalid user ubuntu from 192.0.2.103 port 8408 ssh2
+----------------------------------------
+Time: 2026-04-10T12:01:10+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-04-10T12:01:10+00:00 host sshd-session[40083]: Failed password for invalid user test from 192.0.2.197 port 1259 ssh2
+----------------------------------------
+Time: 2026-04-10T13:22:24+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-04-10T13:22:24+00:00 host sshd-session[40084]: Invalid user root from 198.51.100.26 port 21738
+----------------------------------------
+Time: 2026-04-10T13:22:24+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-04-10T13:22:24+00:00 host sshd-session[40084]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=root
+----------------------------------------
+Time: 2026-04-10T13:22:24+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-04-10T13:22:24+00:00 host sshd-session[40084]: Failed password for invalid user root from 198.51.100.26 port 21738 ssh2
+----------------------------------------
+Time: 2026-04-11T03:59:12+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-11T03:59:12+00:00 host sshd-session[40085]: Invalid user admin from 203.0.113.84 port 47752
+----------------------------------------
+Time: 2026-04-11T03:59:12+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-11T03:59:12+00:00 host sshd-session[40085]: Failed password for invalid user admin from 203.0.113.84 port 47752 ssh2
+----------------------------------------
+Time: 2026-04-11T12:24:55+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-04-11T12:24:55+00:00 host sshd-session[40086]: Invalid user root from 192.0.2.103 port 39636
+----------------------------------------
+Time: 2026-04-11T12:24:55+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-04-11T12:24:55+00:00 host sshd-session[40086]: Failed password for invalid user root from 192.0.2.103 port 39636 ssh2
+----------------------------------------
+Time: 2026-04-11T08:06:03+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-04-11T08:06:03+00:00 host sshd-session[40087]: Failed password for invalid user root from 203.0.113.84 port 55725 ssh2
+----------------------------------------
+Time: 2026-04-13T06:49:23+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-04-13T06:49:23+00:00 host sshd-session[40088]: Failed password for invalid user oracle from 198.51.100.26 port 52479 ssh2
+----------------------------------------
+Time: 2026-04-13T12:58:56+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-04-13T12:58:56+00:00 host sshd-session[40089]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.197  user=ubuntu
+----------------------------------------
+Time: 2026-04-13T12:58:56+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-04-13T12:58:56+00:00 host sshd-session[40089]: Failed password for invalid user ubuntu from 192.0.2.197 port 62673 ssh2
+----------------------------------------
+Time: 2026-04-13T13:28:39+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-13T13:28:39+00:00 host sshd-session[40090]: Invalid user ubuntu from 192.0.2.103 port 50350
+----------------------------------------
+Time: 2026-04-13T13:28:39+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-13T13:28:39+00:00 host sshd-session[40090]: Failed password for invalid user ubuntu from 192.0.2.103 port 50350 ssh2
+----------------------------------------
+Time: 2026-04-14T04:10:30+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-14T04:10:30+00:00 host sshd-session[40091]: Invalid user ubuntu from 192.0.2.103 port 28212
+----------------------------------------
+Time: 2026-04-14T04:10:30+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-14T04:10:30+00:00 host sshd-session[40091]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-04-14T04:10:30+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-14T04:10:30+00:00 host sshd-session[40091]: Failed password for invalid user ubuntu from 192.0.2.103 port 28212 ssh2
+----------------------------------------
+Time: 2026-04-14T12:41:15+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-14T12:41:15+00:00 host sshd-session[40092]: Failed password for invalid user admin from 203.0.113.84 port 20739 ssh2
+----------------------------------------
+Time: 2026-04-14T05:04:13+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-14T05:04:13+00:00 host sshd-session[40093]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-04-14T05:04:13+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-14T05:04:13+00:00 host sshd-session[40093]: Failed password for invalid user ubuntu from 192.0.2.103 port 33831 ssh2
+----------------------------------------
+Time: 2026-04-14T14:27:08+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-04-14T14:27:08+00:00 host sshd-session[40094]: Invalid user admin from 192.0.2.103 port 36923
+----------------------------------------
+Time: 2026-04-14T14:27:08+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-04-14T14:27:08+00:00 host sshd-session[40094]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=admin
+----------------------------------------
+Time: 2026-04-14T14:27:08+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-04-14T14:27:08+00:00 host sshd-session[40094]: Failed password for invalid user admin from 192.0.2.103 port 36923 ssh2
+----------------------------------------
+Time: 2026-04-15T07:23:16+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-04-15T07:23:16+00:00 host sshd-session[40095]: Failed password for invalid user oracle from 198.51.100.26 port 54066 ssh2
+----------------------------------------
+Time: 2026-04-15T12:26:47+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-15T12:26:47+00:00 host sshd-session[40096]: Invalid user admin from 203.0.113.84 port 35375
+----------------------------------------
+Time: 2026-04-15T12:26:47+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-15T12:26:47+00:00 host sshd-session[40096]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=admin
+----------------------------------------
+Time: 2026-04-15T12:26:47+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-15T12:26:47+00:00 host sshd-session[40096]: Failed password for invalid user admin from 203.0.113.84 port 35375 ssh2
+----------------------------------------
+Time: 2026-04-15T08:36:23+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-15T08:36:23+00:00 host sshd-session[40097]: Failed password for invalid user admin from 203.0.113.84 port 9273 ssh2
+----------------------------------------
+Time: 2026-04-16T12:25:41+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-04-16T12:25:41+00:00 host sshd-session[40098]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=root
+----------------------------------------
+Time: 2026-04-16T12:25:41+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-04-16T12:25:41+00:00 host sshd-session[40098]: Failed password for invalid user root from 192.0.2.103 port 30243 ssh2
+----------------------------------------
+Time: 2026-04-16T04:02:27+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-04-16T04:02:27+00:00 host sshd-session[40099]: Failed password for invalid user root from 192.0.2.197 port 47522 ssh2
+----------------------------------------
+Time: 2026-04-17T16:54:29+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-04-17T16:54:29+00:00 host sshd-session[40100]: Failed password for invalid user admin from 192.0.2.103 port 64740 ssh2
+----------------------------------------
+Time: 2026-04-17T16:43:06+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-04-17T16:43:06+00:00 host sshd-session[40101]: Failed password for invalid user root from 192.0.2.103 port 62725 ssh2
+----------------------------------------
+Time: 2026-04-17T02:35:49+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-04-17T02:35:49+00:00 host sshd-session[40102]: Invalid user test from 192.0.2.197 port 3615
+----------------------------------------
+Time: 2026-04-17T02:35:49+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-04-17T02:35:49+00:00 host sshd-session[40102]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.197  user=test
+----------------------------------------
+Time: 2026-04-17T02:35:49+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-04-17T02:35:49+00:00 host sshd-session[40102]: Failed password for invalid user test from 192.0.2.197 port 3615 ssh2
+----------------------------------------
+Time: 2026-04-17T20:45:19+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-04-17T20:45:19+00:00 host sshd-session[40103]: Invalid user root from 198.51.100.26 port 64098
+----------------------------------------
+Time: 2026-04-17T20:45:19+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-04-17T20:45:19+00:00 host sshd-session[40103]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=root
+----------------------------------------
+Time: 2026-04-17T20:45:19+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-04-17T20:45:19+00:00 host sshd-session[40103]: Failed password for invalid user root from 198.51.100.26 port 64098 ssh2
+----------------------------------------
+Time: 2026-04-18T03:04:19+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-04-18T03:04:19+00:00 host sshd-session[40104]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=root
+----------------------------------------
+Time: 2026-04-18T03:04:19+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-04-18T03:04:19+00:00 host sshd-session[40104]: Failed password for invalid user root from 203.0.113.84 port 35393 ssh2
+----------------------------------------
+Time: 2026-04-18T00:00:34+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-18T00:00:34+00:00 host sshd-session[40105]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-04-18T00:00:34+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-18T00:00:34+00:00 host sshd-session[40105]: Failed password for invalid user ubuntu from 192.0.2.103 port 20784 ssh2
+----------------------------------------
+Time: 2026-04-18T15:33:15+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-04-18T15:33:15+00:00 host sshd-session[40106]: Invalid user root from 192.0.2.103 port 36872
+----------------------------------------
+Time: 2026-04-18T15:33:15+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-04-18T15:33:15+00:00 host sshd-session[40106]: Failed password for invalid user root from 192.0.2.103 port 36872 ssh2
+----------------------------------------
+Time: 2026-04-18T01:01:12+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-18T01:01:12+00:00 host sshd-session[40107]: Failed password for invalid user admin from 203.0.113.84 port 33681 ssh2
+----------------------------------------
+Time: 2026-04-20T07:31:02+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-20T07:31:02+00:00 host sshd-session[40108]: Invalid user admin from 203.0.113.84 port 46625
+----------------------------------------
+Time: 2026-04-20T07:31:02+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-20T07:31:02+00:00 host sshd-session[40108]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=admin
+----------------------------------------
+Time: 2026-04-20T07:31:02+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-20T07:31:02+00:00 host sshd-session[40108]: Failed password for invalid user admin from 203.0.113.84 port 46625 ssh2
+----------------------------------------
+Time: 2026-04-20T00:51:18+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-04-20T00:51:18+00:00 host sshd-session[40109]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=root
+----------------------------------------
+Time: 2026-04-20T00:51:18+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-04-20T00:51:18+00:00 host sshd-session[40109]: Failed password for invalid user root from 203.0.113.84 port 49463 ssh2
+----------------------------------------
+Time: 2026-04-21T06:14:29+00:00 host
+IP: 203.0.113.208
+Attempted user: root
+Full log: 2026-04-21T06:14:29+00:00 host sshd-session[40110]: Invalid user root from 203.0.113.208 port 15536
+----------------------------------------
+Time: 2026-04-21T06:14:29+00:00 host
+IP: 203.0.113.208
+Attempted user: root
+Full log: 2026-04-21T06:14:29+00:00 host sshd-session[40110]: Failed password for invalid user root from 203.0.113.208 port 15536 ssh2
+----------------------------------------
+Time: 2026-04-21T15:39:11+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-21T15:39:11+00:00 host sshd-session[40111]: Invalid user ubuntu from 192.0.2.103 port 59775
+----------------------------------------
+Time: 2026-04-21T15:39:11+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-21T15:39:11+00:00 host sshd-session[40111]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-04-21T15:39:11+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-21T15:39:11+00:00 host sshd-session[40111]: Failed password for invalid user ubuntu from 192.0.2.103 port 59775 ssh2
+----------------------------------------
+Time: 2026-04-21T12:03:13+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-04-21T12:03:13+00:00 host sshd-session[40112]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=root
+----------------------------------------
+Time: 2026-04-21T12:03:13+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-04-21T12:03:13+00:00 host sshd-session[40112]: Failed password for invalid user root from 203.0.113.84 port 2572 ssh2
+----------------------------------------
+Time: 2026-04-21T05:25:28+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-04-21T05:25:28+00:00 host sshd-session[40113]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=root
+----------------------------------------
+Time: 2026-04-21T05:25:28+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-04-21T05:25:28+00:00 host sshd-session[40113]: Failed password for invalid user root from 192.0.2.103 port 59886 ssh2
+----------------------------------------
+Time: 2026-04-22T10:12:11+00:00 host
+IP: 203.0.113.208
+Attempted user: root
+Full log: 2026-04-22T10:12:11+00:00 host sshd-session[40114]: Failed password for invalid user root from 203.0.113.208 port 43784 ssh2
+----------------------------------------
+Time: 2026-04-23T12:53:23+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-23T12:53:23+00:00 host sshd-session[40115]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-04-23T12:53:23+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-23T12:53:23+00:00 host sshd-session[40115]: Failed password for invalid user ubuntu from 192.0.2.103 port 22762 ssh2
+----------------------------------------
+Time: 2026-04-24T13:56:07+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-04-24T13:56:07+00:00 host sshd-session[40116]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=admin
+----------------------------------------
+Time: 2026-04-24T13:56:07+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-04-24T13:56:07+00:00 host sshd-session[40116]: Failed password for invalid user admin from 192.0.2.103 port 37798 ssh2
+----------------------------------------
+Time: 2026-04-25T13:05:03+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-25T13:05:03+00:00 host sshd-session[40117]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=admin
+----------------------------------------
+Time: 2026-04-25T13:05:03+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-25T13:05:03+00:00 host sshd-session[40117]: Failed password for invalid user admin from 203.0.113.84 port 47243 ssh2
+----------------------------------------
+Time: 2026-04-25T10:23:47+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-04-25T10:23:47+00:00 host sshd-session[40118]: Failed password for invalid user root from 192.0.2.197 port 59809 ssh2
+----------------------------------------
+Time: 2026-04-25T12:02:24+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-25T12:02:24+00:00 host sshd-session[40119]: Failed password for invalid user ubuntu from 192.0.2.103 port 3308 ssh2
+----------------------------------------
+Time: 2026-04-27T11:17:21+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-27T11:17:21+00:00 host sshd-session[40120]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=admin
+----------------------------------------
+Time: 2026-04-27T11:17:21+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-27T11:17:21+00:00 host sshd-session[40120]: Failed password for invalid user admin from 203.0.113.84 port 63787 ssh2
+----------------------------------------
+Time: 2026-04-27T08:19:00+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-27T08:19:00+00:00 host sshd-session[40121]: Failed password for invalid user admin from 203.0.113.84 port 48312 ssh2
+----------------------------------------
+Time: 2026-04-28T03:30:45+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-04-28T03:30:45+00:00 host sshd-session[40122]: Failed password for invalid user root from 192.0.2.103 port 63727 ssh2
+----------------------------------------
+Time: 2026-04-29T04:59:31+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-04-29T04:59:31+00:00 host sshd-session[40123]: Invalid user test from 192.0.2.197 port 13013
+----------------------------------------
+Time: 2026-04-29T04:59:31+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-04-29T04:59:31+00:00 host sshd-session[40123]: Failed password for invalid user test from 192.0.2.197 port 13013 ssh2
+----------------------------------------
+Time: 2026-04-29T04:38:15+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-29T04:38:15+00:00 host sshd-session[40124]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-04-29T04:38:15+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-04-29T04:38:15+00:00 host sshd-session[40124]: Failed password for invalid user ubuntu from 192.0.2.103 port 22506 ssh2
+----------------------------------------
+Time: 2026-04-29T02:32:12+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-04-29T02:32:12+00:00 host sshd-session[40125]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.197  user=ubuntu
+----------------------------------------
+Time: 2026-04-29T02:32:12+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-04-29T02:32:12+00:00 host sshd-session[40125]: Failed password for invalid user ubuntu from 192.0.2.197 port 26693 ssh2
+----------------------------------------
+Time: 2026-04-30T17:34:20+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-04-30T17:34:20+00:00 host sshd-session[40126]: Failed password for invalid user admin from 203.0.113.84 port 11555 ssh2
+----------------------------------------
+Time: 2026-05-01T06:06:26+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-01T06:06:26+00:00 host sshd-session[40127]: Failed password for invalid user root from 192.0.2.103 port 33692 ssh2
+----------------------------------------
+Time: 2026-05-02T14:39:57+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-05-02T14:39:57+00:00 host sshd-session[40128]: Invalid user admin from 192.0.2.103 port 45202
+----------------------------------------
+Time: 2026-05-02T14:39:57+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-05-02T14:39:57+00:00 host sshd-session[40128]: Failed password for invalid user admin from 192.0.2.103 port 45202 ssh2
+----------------------------------------
+Time: 2026-05-02T09:18:17+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-05-02T09:18:17+00:00 host sshd-session[40129]: Invalid user root from 192.0.2.197 port 38175
+----------------------------------------
+Time: 2026-05-02T09:18:17+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-05-02T09:18:17+00:00 host sshd-session[40129]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.197  user=root
+----------------------------------------
+Time: 2026-05-02T09:18:17+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-05-02T09:18:17+00:00 host sshd-session[40129]: Failed password for invalid user root from 192.0.2.197 port 38175 ssh2
+----------------------------------------
+Time: 2026-05-04T07:09:18+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-04T07:09:18+00:00 host sshd-session[40130]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=root
+----------------------------------------
+Time: 2026-05-04T07:09:18+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-04T07:09:18+00:00 host sshd-session[40130]: Failed password for invalid user root from 192.0.2.103 port 58968 ssh2
+----------------------------------------
+Time: 2026-05-04T07:32:33+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-05-04T07:32:33+00:00 host sshd-session[40131]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=admin
+----------------------------------------
+Time: 2026-05-04T07:32:33+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-05-04T07:32:33+00:00 host sshd-session[40131]: Failed password for invalid user admin from 192.0.2.103 port 16187 ssh2
+----------------------------------------
+Time: 2026-05-04T03:00:30+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-05-04T03:00:30+00:00 host sshd-session[40132]: Failed password for invalid user root from 198.51.100.26 port 58880 ssh2
+----------------------------------------
+Time: 2026-05-04T09:14:07+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-05-04T09:14:07+00:00 host sshd-session[40133]: Invalid user root from 192.0.2.197 port 4326
+----------------------------------------
+Time: 2026-05-04T09:14:07+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-05-04T09:14:07+00:00 host sshd-session[40133]: Failed password for invalid user root from 192.0.2.197 port 4326 ssh2
+----------------------------------------
+Time: 2026-05-05T16:55:11+00:00 host
+IP: 203.0.113.208
+Attempted user: root
+Full log: 2026-05-05T16:55:11+00:00 host sshd-session[40134]: Failed password for invalid user root from 203.0.113.208 port 30457 ssh2
+----------------------------------------
+Time: 2026-05-05T03:40:38+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-05-05T03:40:38+00:00 host sshd-session[40135]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=root
+----------------------------------------
+Time: 2026-05-05T03:40:38+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-05-05T03:40:38+00:00 host sshd-session[40135]: Failed password for invalid user root from 203.0.113.84 port 47535 ssh2
+----------------------------------------
+Time: 2026-05-06T06:16:02+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-06T06:16:02+00:00 host sshd-session[40136]: Failed password for invalid user root from 192.0.2.103 port 40307 ssh2
+----------------------------------------
+Time: 2026-05-06T13:43:23+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-05-06T13:43:23+00:00 host sshd-session[40137]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.197  user=test
+----------------------------------------
+Time: 2026-05-06T13:43:23+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-05-06T13:43:23+00:00 host sshd-session[40137]: Failed password for invalid user test from 192.0.2.197 port 13157 ssh2
+----------------------------------------
+Time: 2026-05-06T17:30:04+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-05-06T17:30:04+00:00 host sshd-session[40138]: Invalid user admin from 192.0.2.103 port 27773
+----------------------------------------
+Time: 2026-05-06T17:30:04+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-05-06T17:30:04+00:00 host sshd-session[40138]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=admin
+----------------------------------------
+Time: 2026-05-06T17:30:04+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-05-06T17:30:04+00:00 host sshd-session[40138]: Failed password for invalid user admin from 192.0.2.103 port 27773 ssh2
+----------------------------------------
+Time: 2026-05-07T20:10:25+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-05-07T20:10:25+00:00 host sshd-session[40139]: Invalid user root from 203.0.113.84 port 46598
+----------------------------------------
+Time: 2026-05-07T20:10:25+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-05-07T20:10:25+00:00 host sshd-session[40139]: Failed password for invalid user root from 203.0.113.84 port 46598 ssh2
+----------------------------------------
+Time: 2026-05-07T01:19:47+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-05-07T01:19:47+00:00 host sshd-session[40140]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=admin
+----------------------------------------
+Time: 2026-05-07T01:19:47+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-05-07T01:19:47+00:00 host sshd-session[40140]: Failed password for invalid user admin from 203.0.113.84 port 38151 ssh2
+----------------------------------------
+Time: 2026-05-08T20:12:25+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-05-08T20:12:25+00:00 host sshd-session[40141]: Failed password for invalid user test from 192.0.2.197 port 48736 ssh2
+----------------------------------------
+Time: 2026-05-09T03:52:05+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-05-09T03:52:05+00:00 host sshd-session[40142]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.197  user=test
+----------------------------------------
+Time: 2026-05-09T03:52:05+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-05-09T03:52:05+00:00 host sshd-session[40142]: Failed password for invalid user test from 192.0.2.197 port 27645 ssh2
+----------------------------------------
+Time: 2026-05-09T00:03:35+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-05-09T00:03:35+00:00 host sshd-session[40143]: Failed password for invalid user root from 192.0.2.197 port 10362 ssh2
+----------------------------------------
+Time: 2026-05-09T11:47:32+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-09T11:47:32+00:00 host sshd-session[40144]: Invalid user ubuntu from 192.0.2.103 port 12275
+----------------------------------------
+Time: 2026-05-09T11:47:32+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-09T11:47:32+00:00 host sshd-session[40144]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-05-09T11:47:32+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-09T11:47:32+00:00 host sshd-session[40144]: Failed password for invalid user ubuntu from 192.0.2.103 port 12275 ssh2
+----------------------------------------
+Time: 2026-05-09T03:24:31+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-05-09T03:24:31+00:00 host sshd-session[40145]: Failed password for invalid user root from 198.51.100.26 port 50409 ssh2
+----------------------------------------
+Time: 2026-05-11T15:20:03+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-05-11T15:20:03+00:00 host sshd-session[40146]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.197  user=root
+----------------------------------------
+Time: 2026-05-11T15:20:03+00:00 host
+IP: 192.0.2.197
+Attempted user: root
+Full log: 2026-05-11T15:20:03+00:00 host sshd-session[40146]: Failed password for invalid user root from 192.0.2.197 port 40846 ssh2
+----------------------------------------
+Time: 2026-05-11T22:52:57+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-05-11T22:52:57+00:00 host sshd-session[40147]: Failed password for invalid user ubuntu from 192.0.2.197 port 11527 ssh2
+----------------------------------------
+Time: 2026-05-12T15:11:36+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-05-12T15:11:36+00:00 host sshd-session[40148]: Invalid user root from 198.51.100.26 port 15319
+----------------------------------------
+Time: 2026-05-12T15:11:36+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-05-12T15:11:36+00:00 host sshd-session[40148]: Failed password for invalid user root from 198.51.100.26 port 15319 ssh2
+----------------------------------------
+Time: 2026-05-12T03:09:15+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-05-12T03:09:15+00:00 host sshd-session[40149]: Failed password for invalid user admin from 192.0.2.103 port 64639 ssh2
+----------------------------------------
+Time: 2026-05-12T21:02:42+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-12T21:02:42+00:00 host sshd-session[40150]: Invalid user ubuntu from 192.0.2.103 port 55956
+----------------------------------------
+Time: 2026-05-12T21:02:42+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-12T21:02:42+00:00 host sshd-session[40150]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-05-12T21:02:42+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-12T21:02:42+00:00 host sshd-session[40150]: Failed password for invalid user ubuntu from 192.0.2.103 port 55956 ssh2
+----------------------------------------
+Time: 2026-05-12T20:26:19+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-05-12T20:26:19+00:00 host sshd-session[40151]: Invalid user oracle from 198.51.100.26 port 39206
+----------------------------------------
+Time: 2026-05-12T20:26:19+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-05-12T20:26:19+00:00 host sshd-session[40151]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=oracle
+----------------------------------------
+Time: 2026-05-12T20:26:19+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-05-12T20:26:19+00:00 host sshd-session[40151]: Failed password for invalid user oracle from 198.51.100.26 port 39206 ssh2
+----------------------------------------
+Time: 2026-05-13T05:01:00+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-05-13T05:01:00+00:00 host sshd-session[40152]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=oracle
+----------------------------------------
+Time: 2026-05-13T05:01:00+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-05-13T05:01:00+00:00 host sshd-session[40152]: Failed password for invalid user oracle from 198.51.100.26 port 41583 ssh2
+----------------------------------------
+Time: 2026-05-13T05:51:30+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-05-13T05:51:30+00:00 host sshd-session[40153]: Invalid user oracle from 198.51.100.26 port 27260
+----------------------------------------
+Time: 2026-05-13T05:51:30+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-05-13T05:51:30+00:00 host sshd-session[40153]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=oracle
+----------------------------------------
+Time: 2026-05-13T05:51:30+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-05-13T05:51:30+00:00 host sshd-session[40153]: Failed password for invalid user oracle from 198.51.100.26 port 27260 ssh2
+----------------------------------------
+Time: 2026-05-13T14:32:32+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-05-13T14:32:32+00:00 host sshd-session[40154]: Invalid user root from 198.51.100.26 port 44087
+----------------------------------------
+Time: 2026-05-13T14:32:32+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-05-13T14:32:32+00:00 host sshd-session[40154]: Failed password for invalid user root from 198.51.100.26 port 44087 ssh2
+----------------------------------------
+Time: 2026-05-14T23:32:05+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-05-14T23:32:05+00:00 host sshd-session[40155]: Failed password for invalid user test from 192.0.2.197 port 4580 ssh2
+----------------------------------------
+Time: 2026-05-15T19:46:44+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-15T19:46:44+00:00 host sshd-session[40156]: Invalid user root from 192.0.2.103 port 54435
+----------------------------------------
+Time: 2026-05-15T19:46:44+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-15T19:46:44+00:00 host sshd-session[40156]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=root
+----------------------------------------
+Time: 2026-05-15T19:46:44+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-15T19:46:44+00:00 host sshd-session[40156]: Failed password for invalid user root from 192.0.2.103 port 54435 ssh2
+----------------------------------------
+Time: 2026-05-15T05:43:50+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-05-15T05:43:50+00:00 host sshd-session[40157]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.197  user=test
+----------------------------------------
+Time: 2026-05-15T05:43:50+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-05-15T05:43:50+00:00 host sshd-session[40157]: Failed password for invalid user test from 192.0.2.197 port 48280 ssh2
+----------------------------------------
+Time: 2026-05-16T05:20:57+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-05-16T05:20:57+00:00 host sshd-session[40158]: Invalid user oracle from 198.51.100.26 port 41232
+----------------------------------------
+Time: 2026-05-16T05:20:57+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-05-16T05:20:57+00:00 host sshd-session[40158]: Failed password for invalid user oracle from 198.51.100.26 port 41232 ssh2
+----------------------------------------
+Time: 2026-05-16T15:13:37+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-16T15:13:37+00:00 host sshd-session[40159]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-05-16T15:13:37+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-16T15:13:37+00:00 host sshd-session[40159]: Failed password for invalid user ubuntu from 192.0.2.103 port 18251 ssh2
+----------------------------------------
+Time: 2026-05-16T05:25:10+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-16T05:25:10+00:00 host sshd-session[40160]: Failed password for invalid user root from 192.0.2.103 port 42742 ssh2
+----------------------------------------
+Time: 2026-05-17T03:49:33+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-05-17T03:49:33+00:00 host sshd-session[40161]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.197  user=test
+----------------------------------------
+Time: 2026-05-17T03:49:33+00:00 host
+IP: 192.0.2.197
+Attempted user: test
+Full log: 2026-05-17T03:49:33+00:00 host sshd-session[40161]: Failed password for invalid user test from 192.0.2.197 port 4207 ssh2
+----------------------------------------
+Time: 2026-05-17T16:37:44+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-05-17T16:37:44+00:00 host sshd-session[40162]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.197  user=ubuntu
+----------------------------------------
+Time: 2026-05-17T16:37:44+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-05-17T16:37:44+00:00 host sshd-session[40162]: Failed password for invalid user ubuntu from 192.0.2.197 port 58861 ssh2
+----------------------------------------
+Time: 2026-05-18T08:24:23+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-05-18T08:24:23+00:00 host sshd-session[40163]: Invalid user admin from 203.0.113.84 port 38861
+----------------------------------------
+Time: 2026-05-18T08:24:23+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-05-18T08:24:23+00:00 host sshd-session[40163]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=admin
+----------------------------------------
+Time: 2026-05-18T08:24:23+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-05-18T08:24:23+00:00 host sshd-session[40163]: Failed password for invalid user admin from 203.0.113.84 port 38861 ssh2
+----------------------------------------
+Time: 2026-05-18T05:39:47+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-18T05:39:47+00:00 host sshd-session[40164]: Invalid user root from 192.0.2.103 port 63806
+----------------------------------------
+Time: 2026-05-18T05:39:47+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-18T05:39:47+00:00 host sshd-session[40164]: Failed password for invalid user root from 192.0.2.103 port 63806 ssh2
+----------------------------------------
+Time: 2026-05-18T18:59:42+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-18T18:59:42+00:00 host sshd-session[40165]: Invalid user ubuntu from 192.0.2.103 port 59726
+----------------------------------------
+Time: 2026-05-18T18:59:42+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-18T18:59:42+00:00 host sshd-session[40165]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-05-18T18:59:42+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-18T18:59:42+00:00 host sshd-session[40165]: Failed password for invalid user ubuntu from 192.0.2.103 port 59726 ssh2
+----------------------------------------
+Time: 2026-05-18T09:39:40+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-18T09:39:40+00:00 host sshd-session[40166]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=root
+----------------------------------------
+Time: 2026-05-18T09:39:40+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-18T09:39:40+00:00 host sshd-session[40166]: Failed password for invalid user root from 192.0.2.103 port 29350 ssh2
+----------------------------------------
+Time: 2026-05-19T19:41:02+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-19T19:41:02+00:00 host sshd-session[40167]: Invalid user root from 192.0.2.103 port 2484
+----------------------------------------
+Time: 2026-05-19T19:41:02+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-19T19:41:02+00:00 host sshd-session[40167]: Failed password for invalid user root from 192.0.2.103 port 2484 ssh2
+----------------------------------------
+Time: 2026-05-20T17:14:26+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-05-20T17:14:26+00:00 host sshd-session[40168]: Invalid user admin from 192.0.2.103 port 39270
+----------------------------------------
+Time: 2026-05-20T17:14:26+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-05-20T17:14:26+00:00 host sshd-session[40168]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=admin
+----------------------------------------
+Time: 2026-05-20T17:14:26+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-05-20T17:14:26+00:00 host sshd-session[40168]: Failed password for invalid user admin from 192.0.2.103 port 39270 ssh2
+----------------------------------------
+Time: 2026-05-20T05:08:00+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-05-20T05:08:00+00:00 host sshd-session[40169]: Failed password for invalid user admin from 192.0.2.103 port 62404 ssh2
+----------------------------------------
+Time: 2026-05-20T20:09:55+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-05-20T20:09:55+00:00 host sshd-session[40170]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=root
+----------------------------------------
+Time: 2026-05-20T20:09:55+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-05-20T20:09:55+00:00 host sshd-session[40170]: Failed password for invalid user root from 198.51.100.26 port 44636 ssh2
+----------------------------------------
+Time: 2026-05-21T20:52:35+00:00 host
+IP: 203.0.113.208
+Attempted user: root
+Full log: 2026-05-21T20:52:35+00:00 host sshd-session[40171]: Invalid user root from 203.0.113.208 port 59526
+----------------------------------------
+Time: 2026-05-21T20:52:35+00:00 host
+IP: 203.0.113.208
+Attempted user: root
+Full log: 2026-05-21T20:52:35+00:00 host sshd-session[40171]: Failed password for invalid user root from 203.0.113.208 port 59526 ssh2
+----------------------------------------
+Time: 2026-05-21T07:10:57+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-05-21T07:10:57+00:00 host sshd-session[40172]: Invalid user oracle from 198.51.100.26 port 1050
+----------------------------------------
+Time: 2026-05-21T07:10:57+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-05-21T07:10:57+00:00 host sshd-session[40172]: Failed password for invalid user oracle from 198.51.100.26 port 1050 ssh2
+----------------------------------------
+Time: 2026-05-21T05:03:58+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-05-21T05:03:58+00:00 host sshd-session[40173]: Invalid user root from 198.51.100.26 port 52068
+----------------------------------------
+Time: 2026-05-21T05:03:58+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-05-21T05:03:58+00:00 host sshd-session[40173]: Failed password for invalid user root from 198.51.100.26 port 52068 ssh2
+----------------------------------------
+Time: 2026-05-22T16:38:41+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-22T16:38:41+00:00 host sshd-session[40174]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=root
+----------------------------------------
+Time: 2026-05-22T16:38:41+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-22T16:38:41+00:00 host sshd-session[40174]: Failed password for invalid user root from 192.0.2.103 port 34247 ssh2
+----------------------------------------
+Time: 2026-05-22T02:19:40+00:00 host
+IP: 198.51.100.26
+Attempted user: oracle
+Full log: 2026-05-22T02:19:40+00:00 host sshd-session[40175]: Failed password for invalid user oracle from 198.51.100.26 port 4201 ssh2
+----------------------------------------
+Time: 2026-05-23T12:54:27+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-05-23T12:54:27+00:00 host sshd-session[40176]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=root
+----------------------------------------
+Time: 2026-05-23T12:54:27+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-05-23T12:54:27+00:00 host sshd-session[40176]: Failed password for invalid user root from 203.0.113.84 port 49860 ssh2
+----------------------------------------
+Time: 2026-05-23T07:06:16+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-05-23T07:06:16+00:00 host sshd-session[40177]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=root
+----------------------------------------
+Time: 2026-05-23T07:06:16+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-05-23T07:06:16+00:00 host sshd-session[40177]: Failed password for invalid user root from 203.0.113.84 port 16247 ssh2
+----------------------------------------
+Time: 2026-05-23T08:45:03+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-05-23T08:45:03+00:00 host sshd-session[40178]: Failed password for invalid user ubuntu from 192.0.2.197 port 18455 ssh2
+----------------------------------------
+Time: 2026-05-23T09:41:59+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-05-23T09:41:59+00:00 host sshd-session[40179]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.84  user=admin
+----------------------------------------
+Time: 2026-05-23T09:41:59+00:00 host
+IP: 203.0.113.84
+Attempted user: admin
+Full log: 2026-05-23T09:41:59+00:00 host sshd-session[40179]: Failed password for invalid user admin from 203.0.113.84 port 64275 ssh2
+----------------------------------------
+Time: 2026-05-25T23:12:10+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-25T23:12:10+00:00 host sshd-session[40180]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=root
+----------------------------------------
+Time: 2026-05-25T23:12:10+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-25T23:12:10+00:00 host sshd-session[40180]: Failed password for invalid user root from 192.0.2.103 port 49923 ssh2
+----------------------------------------
+Time: 2026-05-25T12:58:54+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-05-25T12:58:54+00:00 host sshd-session[40181]: Failed password for invalid user root from 198.51.100.26 port 42357 ssh2
+----------------------------------------
+Time: 2026-05-26T00:27:46+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-05-26T00:27:46+00:00 host sshd-session[40182]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.26  user=root
+----------------------------------------
+Time: 2026-05-26T00:27:46+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-05-26T00:27:46+00:00 host sshd-session[40182]: Failed password for invalid user root from 198.51.100.26 port 16348 ssh2
+----------------------------------------
+Time: 2026-05-26T18:04:36+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-26T18:04:36+00:00 host sshd-session[40183]: Invalid user ubuntu from 192.0.2.103 port 60713
+----------------------------------------
+Time: 2026-05-26T18:04:36+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-26T18:04:36+00:00 host sshd-session[40183]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-05-26T18:04:36+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-26T18:04:36+00:00 host sshd-session[40183]: Failed password for invalid user ubuntu from 192.0.2.103 port 60713 ssh2
+----------------------------------------
+Time: 2026-05-26T05:22:09+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-26T05:22:09+00:00 host sshd-session[40184]: Invalid user ubuntu from 192.0.2.103 port 46947
+----------------------------------------
+Time: 2026-05-26T05:22:09+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-26T05:22:09+00:00 host sshd-session[40184]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-05-26T05:22:09+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-26T05:22:09+00:00 host sshd-session[40184]: Failed password for invalid user ubuntu from 192.0.2.103 port 46947 ssh2
+----------------------------------------
+Time: 2026-05-26T22:04:47+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-05-26T22:04:47+00:00 host sshd-session[40185]: Invalid user root from 203.0.113.84 port 4083
+----------------------------------------
+Time: 2026-05-26T22:04:47+00:00 host
+IP: 203.0.113.84
+Attempted user: root
+Full log: 2026-05-26T22:04:47+00:00 host sshd-session[40185]: Failed password for invalid user root from 203.0.113.84 port 4083 ssh2
+----------------------------------------
+Time: 2026-05-27T21:04:56+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-27T21:04:56+00:00 host sshd-session[40186]: Failed password for invalid user ubuntu from 192.0.2.103 port 57895 ssh2
+----------------------------------------
+Time: 2026-05-27T06:13:07+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-27T06:13:07+00:00 host sshd-session[40187]: Invalid user root from 192.0.2.103 port 3243
+----------------------------------------
+Time: 2026-05-27T06:13:07+00:00 host
+IP: 192.0.2.103
+Attempted user: root
+Full log: 2026-05-27T06:13:07+00:00 host sshd-session[40187]: Failed password for invalid user root from 192.0.2.103 port 3243 ssh2
+----------------------------------------
+Time: 2026-05-27T02:52:48+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-05-27T02:52:48+00:00 host sshd-session[40188]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.197  user=ubuntu
+----------------------------------------
+Time: 2026-05-27T02:52:48+00:00 host
+IP: 192.0.2.197
+Attempted user: ubuntu
+Full log: 2026-05-27T02:52:48+00:00 host sshd-session[40188]: Failed password for invalid user ubuntu from 192.0.2.197 port 42412 ssh2
+----------------------------------------
+Time: 2026-05-28T06:18:20+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-28T06:18:20+00:00 host sshd-session[40189]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.0.2.103  user=ubuntu
+----------------------------------------
+Time: 2026-05-28T06:18:20+00:00 host
+IP: 192.0.2.103
+Attempted user: ubuntu
+Full log: 2026-05-28T06:18:20+00:00 host sshd-session[40189]: Failed password for invalid user ubuntu from 192.0.2.103 port 23077 ssh2
+----------------------------------------
+Time: 2026-05-28T01:45:48+00:00 host
+IP: 192.0.2.103
+Attempted user: admin
+Full log: 2026-05-28T01:45:48+00:00 host sshd-session[40190]: Failed password for invalid user admin from 192.0.2.103 port 25142 ssh2

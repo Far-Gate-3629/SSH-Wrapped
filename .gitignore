@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+# personal logs + anything derived from them — never commit
+demo/private/
+deck/
+*.log
+*.csv
+
+# generated card decks — regenerate with ./sshw.py cards
+demo/cards/
+
+# third-party assets — ./sshw.py fetch downloads them on first run
+*.gz
+*.ttf
+*.mmdb*

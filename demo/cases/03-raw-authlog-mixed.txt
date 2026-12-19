@@ -1,0 +1,6 @@
+2026-09-01T10:00:00+00:00 host sshd-session[100]: Failed password for invalid user guest from 198.51.100.26 port 52386 ssh2
+2026-09-01T10:00:01+00:00 host sshd-session[100]: Connection closed by invalid user guest 198.51.100.26 port 52386 [preauth]
+Sep  2 11:00:00 host sshd-session[101]: Failed password for root from 203.0.113.84 port 40000 ssh2
+2026-09-02T12:00:00+00:00 host sshd[102]: Accepted password for ops from 8.8.8.8 port 1234 ssh2
+2026-09-02T12:00:01+00:00 host sshd[102]: pam_unix(sshd:session): session opened for user ops by (uid=0)
+Sep  3 09:00:00 host sshd-session[103]: Invalid user test from 192.0.2.197 port 5000

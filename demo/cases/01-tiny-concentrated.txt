@@ -1,0 +1,20 @@
+----------------------------------------
+Time: 2026-09-01T10:00:00+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-09-01T10:00:00+00:00 host sshd-session[100]: Failed password for root from 198.51.100.26 port 52386 ssh2
+----------------------------------------
+Time: 2026-09-01T10:00:02+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-09-01T10:00:02+00:00 host sshd-session[100]: Failed password for root from 198.51.100.26 port 52386 ssh2
+----------------------------------------
+Time: 2026-09-02T11:00:00+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-09-02T11:00:00+00:00 host sshd-session[101]: Failed password for root from 198.51.100.26 port 52387 ssh2
+----------------------------------------
+Time: 2026-09-02T11:00:05+00:00 host
+IP: 198.51.100.26
+Attempted user: root
+Full log: 2026-09-02T11:00:05+00:00 host sshd-session[101]: Invalid user root from 198.51.100.26 port 52387
